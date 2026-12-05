@@ -335,6 +335,20 @@
      "sha256": "57b3857d7e4a6bebd3c3bace5bbe00378c48e9c94a57640f889431a0db08a90d"
     }
    ]
+  },
+  {
+   "id": "s21-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T07:25:14Z",
+   "files": [
+    {
+     "path": "proofs/oeis-a212210.R1.H1.lean",
+     "src": "files/s21-20261205/oeis-a212210.R1.H1.lean",
+     "blob": "273fffd7adc97b8052238c0c2e2ea3fcdbf200a5",
+     "sha256": "918176f791128469a8e0610956a54f154c8565c9a2608c7abb0f8fdf1c3e2273"
+    }
+   ]
   }
  ]
 }
