@@ -457,6 +457,20 @@
     }
    ],
    "skip": true
+  },
+  {
+   "id": "s27-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T08:52:21Z",
+   "files": [
+    {
+     "path": "proofs/Erdos107.erdos_107.R1.H1.R2.H1.lean",
+     "src": "files/s27-20261205/Erdos107.erdos_107.R1.H1.R2.H1.lean",
+     "blob": "241bb013a938300f74e57bced8724222bf6155af",
+     "sha256": "92706a4d4a9bda6d60757cb50df26e6ad5c921da9191a2b06655b18a9e5915f4"
+    }
+   ]
   }
  ]
 }
