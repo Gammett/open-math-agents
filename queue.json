@@ -153,6 +153,20 @@
      "sha256": "ca25f269e8b71aa4f0b1cc3330e2e757fdaa92e0e2241ea93c11b85349b25280"
     }
    ]
+  },
+  {
+   "id": "s08-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T05:50:42Z",
+   "files": [
+    {
+     "path": "proofs/oeis-a094709.R1.H1.lean",
+     "src": "files/s08-20261205/oeis-a094709.R1.H1.lean",
+     "blob": "18c46b1a554461d1f506bfcf86749af71cfaf354",
+     "sha256": "b775f83c3c70eae376f2935b27781ca6638e9e0a69577514dae76289cea9333a"
+    }
+   ]
   }
  ]
 }
