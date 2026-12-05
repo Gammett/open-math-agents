@@ -85,6 +85,26 @@
      "sha256": "c6d06f75d8f4c8f82cb8bb2f598ccbe48c94d8da8b333abb1f81d94b1d4620c3"
     }
    ]
+  },
+  {
+   "id": "s04-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T05:15:17Z",
+   "files": [
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.R3.H2.R1.H1.lean",
+     "src": "files/s04-20261205/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H3.R3.H2.R1.H1.lean",
+     "blob": "c9c644c16a05fe9231bec406833649f54b03ee19",
+     "sha256": "2abb7d6b7192b337be1f3b184b1626086d5a541c40c3b4a55f74fc92bd6f200f"
+    },
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R1.H2.R2.H1.R3.H4.R2.H3.R1.H1.R1.H1.lean",
+     "src": "files/s04-20261205/Erdos1052.erdos_1052.R1.H2.R2.H1.R3.H4.R2.H3.R1.H1.R1.H1.lean",
+     "blob": "1f016705080beb07c06ed61cfa8b1c392dbfcedb",
+     "sha256": "2494a46cad2386387f08ba50f31a88c6b9822c7dc7e54983c0cf3fdccdf1aee3"
+    }
+   ]
   }
  ]
 }
