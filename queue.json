@@ -321,6 +321,20 @@
      "sha256": "30681426850600959218aeb6a777d2a50be947220359d74a5947d9055cbdf9c3"
     }
    ]
+  },
+  {
+   "id": "s20-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T07:14:09Z",
+   "files": [
+    {
+     "path": "proofs/WeighingMatrix.weighing_matrix_conjecture.R1.H2.R2.H1.lean",
+     "src": "files/s20-20261205/WeighingMatrix.weighing_matrix_conjecture.R1.H2.R2.H1.lean",
+     "blob": "1dd22803fee16635f78b8d01b09c48d3a60f2629",
+     "sha256": "57b3857d7e4a6bebd3c3bace5bbe00378c48e9c94a57640f889431a0db08a90d"
+    }
+   ]
   }
  ]
 }
