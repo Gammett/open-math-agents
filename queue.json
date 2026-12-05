@@ -307,6 +307,20 @@
      "sha256": "dd0aa00794379de32ce0a622e80b6d54ea6f0ff634091a5eac9cd7086cd01a89"
     }
    ]
+  },
+  {
+   "id": "s19-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T06:59:09Z",
+   "files": [
+    {
+     "path": "proofs/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H1.lean",
+     "src": "files/s19-20261205/Mandelbrot.volume_frontier_mandelbrotSet_eq_zero.R1.H2.R1.H1.lean",
+     "blob": "c96ef222047885c3620a8a06c4259fc7763a9c19",
+     "sha256": "30681426850600959218aeb6a777d2a50be947220359d74a5947d9055cbdf9c3"
+    }
+   ]
   }
  ]
 }
