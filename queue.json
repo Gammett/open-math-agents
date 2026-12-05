@@ -427,6 +427,20 @@
     }
    ],
    "skip": true
+  },
+  {
+   "id": "s25-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T08:34:02Z",
+   "files": [
+    {
+     "path": "proofs/oeis-a108068.R1.H2.R1.H1.lean",
+     "src": "files/s25-20261205/oeis-a108068.R1.H2.R1.H1.lean",
+     "blob": "9c106ef2033a232328e6922ad76eeaa18214d940",
+     "sha256": "2ac98f0c5004e7d8962fd1991833d2c2121ca62cfde0655ae1be90ceb59c02de"
+    }
+   ]
   }
  ]
 }
