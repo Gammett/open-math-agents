@@ -167,6 +167,20 @@
      "sha256": "b775f83c3c70eae376f2935b27781ca6638e9e0a69577514dae76289cea9333a"
     }
    ]
+  },
+  {
+   "id": "s09-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T05:56:27Z",
+   "files": [
+    {
+     "path": "proofs/ERH.extended_riemann_hypothesis.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+     "src": "files/s09-20261205/ERH.extended_riemann_hypothesis.R1.H2.R2.H2.R1.H2.R1.H1.lean",
+     "blob": "3a2a3308e3c3733601b6f3078e5db5a4af63afb7",
+     "sha256": "e1d27d656d80ca45faffff512b8f668a2c8f3b51bf099263010d8d65f22fe4ce"
+    }
+   ]
   }
  ]
 }
