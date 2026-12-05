@@ -119,6 +119,20 @@
      "sha256": "40a82f8a96c2079d907e086f34c06d98a74be4d9667f680df393885777657c50"
     }
    ]
+  },
+  {
+   "id": "s06-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T05:26:07Z",
+   "files": [
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R4.H2.R2.H1.lean",
+     "src": "files/s06-20261205/Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R4.H2.R2.H1.lean",
+     "blob": "b4e363e52e32e5d7eefd68324502b4666857f357",
+     "sha256": "20b67db3ab4f08c3d9ae16d81ace4aacee586fbf42d23b6f4b9e65c1b44b79ca"
+    }
+   ]
   }
  ]
 }
