@@ -265,6 +265,20 @@
      "sha256": "8925cc30262561ff9853bd09b7e0299312f8b9c1a9db35f5556acf7e3def9d5b"
     }
    ]
+  },
+  {
+   "id": "s16-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T06:45:05Z",
+   "files": [
+    {
+     "path": "proofs/oeis-a074063.R1.H2.R1.H1.lean",
+     "src": "files/s16-20261205/oeis-a074063.R1.H2.R1.H1.lean",
+     "blob": "cdb4a65f55242df4bdf3c922b099591ff4551da4",
+     "sha256": "c28b752c36dfaf99de8f34f1354863379e8a23923ae5bdb14c5d52937cc63d4d"
+    }
+   ]
   }
  ]
 }
