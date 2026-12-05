@@ -105,6 +105,20 @@
      "sha256": "2494a46cad2386387f08ba50f31a88c6b9822c7dc7e54983c0cf3fdccdf1aee3"
     }
    ]
+  },
+  {
+   "id": "s05-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T05:20:39Z",
+   "files": [
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R1.H2.R2.H2.R3.H4.R1.H4.R2.H1.lean",
+     "src": "files/s05-20261205/Erdos1052.erdos_1052.R1.H2.R2.H2.R3.H4.R1.H4.R2.H1.lean",
+     "blob": "bbe37ecdc5d4f916033d7d149dcebd267d922343",
+     "sha256": "40a82f8a96c2079d907e086f34c06d98a74be4d9667f680df393885777657c50"
+    }
+   ]
   }
  ]
 }
