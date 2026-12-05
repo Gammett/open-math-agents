@@ -53,6 +53,38 @@
      "sha256": "4d4724796291370cda91a25cf5f7076398e4c1f10ad9875f9cca1129710cacb2"
     }
    ]
+  },
+  {
+   "id": "s03-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T05:03:56Z",
+   "files": [
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H1.lean",
+     "src": "files/s03-20261205/Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H2.R1.H1.R1.H1.R1.H1.lean",
+     "blob": "0cd9c4435824ae2a8dd654fede61d17abbbeb44c",
+     "sha256": "cb57c39d8a8f349bfe379023a856850bfa5fd852d389a7f5b1a6cf7de5a5ed15"
+    },
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H2.R1.H1.R4.H1.lean",
+     "src": "files/s03-20261205/Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H2.R1.H1.R4.H1.lean",
+     "blob": "379f423064e7a1534c64f1835f75ddd372d8c4f0",
+     "sha256": "4dc231a053f40f6dcc07abc7aed8048da8e0bac121f1351e3dde24074751919c"
+    },
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R2.H2.R3.H1.R2.H1.R2.H3.R3.H3.lean",
+     "src": "files/s03-20261205/Erdos1052.erdos_1052.R2.H2.R3.H1.R2.H1.R2.H3.R3.H3.lean",
+     "blob": "3462258042f3d95d2b189c1710dd93117a28af0b",
+     "sha256": "3792c71c7c8c8b4e63ebada551f2dd00a6f3a31d5f910971f83628205a457842"
+    },
+    {
+     "path": "proofs/Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R3.H2.R2.H2.R1.H1.lean",
+     "src": "files/s03-20261205/Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R3.H2.R2.H2.R1.H1.lean",
+     "blob": "85dc8805685bcdb583f22a9779350545571de8ad",
+     "sha256": "c6d06f75d8f4c8f82cb8bb2f598ccbe48c94d8da8b333abb1f81d94b1d4620c3"
+    }
+   ]
   }
  ]
 }
