@@ -442,6 +442,20 @@
     }
    ],
    "skip": true
+  },
+  {
+   "id": "s26-20261205",
+   "agent": "claude",
+   "model": "claude-opus-5-5",
+   "added": "2026-12-05T08:42:22Z",
+   "files": [
+    {
+     "path": "proofs/oeis-a270616.R1.H1.lean",
+     "src": "files/s26-20261205/oeis-a270616.R1.H1.lean",
+     "blob": "1e7c89ac4253c0cbf873ca16a6f68f4653c5498b",
+     "sha256": "3ed31b990867d32594da4612e1b3b2687c0b7ab32d251bdbf029b3da2d269bc6"
+    }
+   ]
   }
  ]
 }
